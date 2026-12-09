@@ -19,7 +19,7 @@ Signing up needs an access code: [email me](mailto:cojedadesilva@g.hmc.edu?subje
 
 ## Demo video
 
-{{< video https://youtu.be/DJZGS19IIK4 title="Video: demo of ChambIAndo, from the Extended Resume to tailored job material" >}}
+{{< video https://www.youtube.com/watch?v=L5PvzDjXRgY title="Video: demo of ChambIAndo, from the Extended Resume to tailored job material" >}}
 
 ## The problem
 
@@ -31,22 +31,45 @@ Applicants tailor every resume and cover letter by hand and research each compan
 
 ## How it works
 
-1. **Build your Extended Resume once.** Upload an old resume (PDF, Word or text) or type your experience. It can be longer than one page. The app splits it into separate points, and you check each one before it's saved.
-2. **Add a job.** Paste the posting's link and the app fills in the company, role, location, pay and description for you to check (no AI: it reads Greenhouse, Lever and Ashby postings through their public APIs, and other pages from their job data or text). You can also type the job in. The app shows how well your points match it.
-3. **Get the material for that job.** A one-page tailored resume and a cover letter in your own voice, each one click away from the job on the Home page, with a PDF download of each.
+The Home page has three numbered steps. You fill in step 1 once, then repeat steps 2 and 3 for each job you apply to.
 
-Home is the center of the app: upload a resume, open the Extended Resume and the portfolio check, answer "Is your resume easy to understand?" (the Resume Interview), and see every job you're interested in with its resume and cover letter. A dot on a job or tile shows when an AI task there is running or has finished, and a red box marks a cover letter that reads as AI-written.
+### Step 1: Tell the app about yourself
 
-- **Resume Builder:** keeps a library of resumes: one per job plus as many general ones as you want, each with a name and one of five templates (classic, modern, traditional, compact, minimal). Every template stays single-column for applicant tracking systems. You can copy a resume, drag points into your own order, and each one reopens on the step you left it.
-- **Cover Letter:** the app first asks you 4–5 questions about the job (why this company, a story for its top need, a connection, a gap), then writes a full draft or a skeleton with blanks for you to fill, built on your answers. You can paste the company's About page, reuse answers you wrote for similar jobs, and see a "sounds like my resume" meter so the letter doesn't just retell your bullets. Mark the version you sent, and download it as PDF, Word, Markdown, LaTeX, HTML or plain text.
+![Step 1 on Home: everything the AI is allowed to use about you](images/Section1.png){fig-alt="Step 1 on ChambIAndo's Home page, titled 'Information about you', with the note 'Everything the AI may use, and nothing else'. It has a box to drop a resume (PDF, DOCX or TXT, max 5 MB, nothing added until you accept it), an Extended Resume card showing 8 entries and 21 points with a 'View and edit' link, a Portfolio card to check your portfolio site, and a section titled 'Is your resume easy to understand?' with a 'Check my resume' button and a note that 6 questions from the portfolio check are waiting."}
+
+- **Upload a resume.** The app splits it into separate points and adds them to your **Extended Resume**, a single list of everything you've done that can run longer than a page. Nothing is added until you accept it, and uploading another resume only adds what's new.
+- **Check your portfolio site** (optional). The AI reads the pages you pick and compares them with your resume.
+- **Answer the Resume Interview** ("Check my resume"). The AI asks about anything unclear or missing, like a recruiter would, and suggests clearer points from your answers.
+
+These pieces feed each other. In the portfolio check below, the AI found four jobs on my resume that my site doesn't show, and it saved a question about each one for my Resume Interview.
+
+![The portfolio check on this site: a score, and questions saved for the Resume Interview](images/AI_Portfolio_Check.png){fig-alt="ChambIAndo's portfolio check run on carlos-o-de-s.github.io. On the left, a list of the site's pages with all 30 picked and checked, and a report scoring the site 82/100: 82 overall, 90 for content, 75 for matching the resume, and 1 broken link. The summary says the portfolio is detailed but leaves out resume roles at Blackrock Neurotech, CuTE Lab, Sokil Imaging and Northstar Radioisotopes. On the right, a button to run Google PageSpeed, a list of past checks, and a panel titled 'Saved for your Resume Interview' that lists those four roles as 'Not on site', each with a question such as whether that work could be added to the site."}
+
+### Step 2: Add the jobs you want
+
+![Step 2 on Home: a job added from its posting, with its own resume and cover letter](images/Section2.png){fig-alt="Step 2 on ChambIAndo's Home page, titled 'Add job targets to tailor your applications'. It has tabs to paste a job posting link or paste the description, an 'Import job posting' button, and a 'Search for jobs (experimental)' link. Below, under 'Applied (1)', is an Avionics Systems Engineer (Starship) job at SpaceX in Starbase, TX, with its stage set to 'applied', a '17 points picked' tag, and buttons for Resume, Cover letter, PDF downloads of each, Questions and Remove. A red warning says the AI-writing check rated cover letter v1 as 99% likely AI-written and asks the user to put it in their own words before sending it."}
+
+- **Paste the posting's link** and the app fills in the company, role, location, pay and description for you to check. If the site needs a login (LinkedIn and Handshake often do), paste the description instead.
+- **Get a resume and cover letter for that job.** The AI picks the points from your Extended Resume that fit the job best (17 for the SpaceX job above) and builds both from them.
+- **Track where each application stands.** Set the stage (here, "applied") as you hear back.
+
+A red box warns you when a cover letter reads as AI-written, so you rewrite it in your own words before sending it.
+
+### Step 3: Edit and download
+
+![Step 3 on Home: links to every resume and cover letter](images/Section3.png){fig-alt="Step 3 on ChambIAndo's Home page, titled 'Modify written material'. It has two cards: Resumes (1 resume; edit, copy, change the look and download every version) with a link to the Resume Builder, and Cover letters (1 job, 1 version; write one for a job, try versions, mark the one you sent, download) with a link to Cover Letters."}
+
+- **Resumes:** every resume you've made, one per job plus any general ones. Copy one, change its points or look, and download it.
+- **Cover letters:** write one for a job, try different versions, mark the one you sent, and download it.
+
+![The Resume Builder's library: a separate one-page resume for each SpaceX job](images/Versions_resumes.png){width="60%" fig-alt="The 'Your resumes (2)' library in ChambIAndo's Resume Builder. It shows two one-page resume previews, one for SpaceX Build Engineer (Starship Mechanisms) built from 18 points and still being tailored, and one for SpaceX Avionics Systems Engineer (Starship) built from 17 points and marked applied, with an 'AI feedback ready' link. Both use the Classic template and have Continue, Rename, Duplicate, PDF and Delete buttons."}
+
+### More features
+
+- **Resume Builder:** five templates (classic, modern, traditional, compact, minimal), all single-column so applicant tracking systems can read them. Drag points into your own order, and fit the resume to one page.
+- **Cover Letter:** the app first asks you 4–5 questions about the job (why this company, a story for its top need, a connection, a gap) and builds the letter on your answers, as a full draft or a skeleton with blanks for you to fill. A "sounds like my resume" meter keeps the letter from just retelling your bullets. Download it as PDF, Word, Markdown, LaTeX, HTML or plain text.
 - **Experimental features:** job search, writing samples, an elevator pitch to practice out loud, a mock interview with feedback on each answer, and a LinkedIn profile check (from LinkedIn's "Save to PDF" or pasted text; LinkedIn is never scraped). They work, but are still being tested.
-- **Account:** change your details and password, sign out other browsers, export all your data as a file and restore it later, or delete chosen data or the whole account.
-
-![The AI review of the Extended Resume: a score, a summary, and a flag for each problem with an "AI rewrite" button](images/AIResumeReview.png){fig-alt="ChambIAndo's Extended Resume page on the AI review tab. It shows a score of 78/100 with 14 open flags, a short summary of the resume's strengths and weaknesses, and a high-priority grammar flag saying bullet 21 cuts off mid-sentence, with a box to add missing details and Edit and AI rewrite buttons. A side panel offers a LanguageTool spelling and grammar check and explains that nothing changes until the user saves."}
-
-![The Resume Builder: a tailored one-page resume, page fit, and downloads in six formats](images/ResumeBuilder.png){fig-alt="ChambIAndo's Resume Builder showing a tailored resume with experience, projects and skills sections. The side panel has download buttons for PDF, Word, Markdown, LaTeX, plain text and HTML, a button to write a cover letter for Texas Instruments, and a page-fit meter reading 100% of 1 page with layout options: auto-fit, compact (83%), balanced (98%) and comfortable (1.17 pages)."}
-
-![Checking a portfolio site: the AI reads the picked pages and PageSpeed Insights adds speed and accessibility issues](images/PortfolioCheck.png){fig-alt="ChambIAndo's Portfolio and LinkedIn page. On the left, a list of this portfolio's pages to pick (12 of 12 picked, 187 pages left today) and a report scoring the site 82 overall, 88 for content, 75 for matching the resume, with 0 broken links, plus a summary noting resume roles missing from the site. On the right, Google PageSpeed findings such as low color contrast, headings out of order, cache lifetimes and render-blocking requests."}
+- **Account:** change your details and password, sign out other browsers, export all your data and restore it later, or delete chosen data or the whole account.
 
 ### What the AI does
 
